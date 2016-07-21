@@ -1,0 +1,15 @@
+# Roadmap for 2016 and time estimations
+
+See list of issues:
+- [prio:1](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A1)
+- [prio:2](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A2)
+- [prio:3](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A3)
+- [Q3](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20milestone%3A2016%2FQ3)
+- [Q4](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20milestone%3A2016%2FQ4)
+
+Meaning of labels:
+- **XS** = 1h .. 2h
+- **S** = 2h .. 1d
+- **M** = 1d .. 2d
+- **L** = 2d .. 1w
+- **XL** = 1w .. 2w
