@@ -5,6 +5,7 @@ See list of issues:
 - [prio:3](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A3)
 - [Q3](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20milestone%3A2016%2FQ3)
 - [Q4](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20milestone%3A2016%2FQ4)
+- [dotify](https://github.com/sbsdev/pipeline-mod-sbs/issues?q=is%3Aissue+is%3Aopen+label%3Adotify) (collab with Joel)
 
 Meaning of labels:
 - **XS** = 1h .. 2h
@@ -19,6 +20,6 @@ without having to depend on e.g. Dotify releases, the plan is to
 develop within the "aggregator project"
 https://github.com/snaekobbi/pipeline. Whenever we want to deploy, we
 just make a (local) release (or snapshot) of this one project. This
-simplifies things a lot. At the same time we make regular pull
-requests to the individual upstream repositories so that we can rebase
-on released versions eventually.
+simplifies things a lot, and I think it will improve productivity. At
+the same time we make regular pull requests to the individual upstream
+repositories so that we can rebase on released versions eventually.
