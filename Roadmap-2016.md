@@ -1,5 +1,4 @@
 # Roadmap for 2016 and time estimations
-
 See list of issues:
 - [prio:1](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A1)
 - [prio:2](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=label%3Aprio%3A2)
@@ -13,3 +12,13 @@ Meaning of labels:
 - **M** = 1d .. 2d
 - **L** = 2d .. 1w
 - **XL** = 1w .. 2w
+
+## Workflow
+In order to allow fast and frequent deployment to the test server
+without having to depend on e.g. Dotify releases, the plan is to
+develop within the "aggregator project"
+https://github.com/snaekobbi/pipeline. Whenever we want to deploy, we
+just make a (local) release (or snapshot) of this one project. This
+simplifies things a lot. At the same time we make regular pull
+requests to the individual upstream repositories so that we can rebase
+on released versions eventually.
