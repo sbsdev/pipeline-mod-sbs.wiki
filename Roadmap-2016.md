@@ -14,6 +14,8 @@ Meaning of labels:
 - **L** = 2d .. 1w
 - **XL** = 1w .. 2w
 
+If you sum everything we end up with something between 200 and 440 hours (between 2 and 4.5 month if I work 3/5 and would work alone). It's a very rough estimate but at least it gives an idea.
+
 ## Workflow
 In order to allow fast and frequent deployment to the test server
 without having to depend on e.g. Dotify releases, the plan is to
