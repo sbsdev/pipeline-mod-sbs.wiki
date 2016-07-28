@@ -7,6 +7,8 @@ See list of issues:
 - [Q4](https://github.com/sbsdev/pipeline-mod-sbs/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20milestone%3A2016%2FQ4)
 - [dotify](https://github.com/sbsdev/pipeline-mod-sbs/issues?q=is%3Aissue+is%3Aopen+label%3Adotify) (collab with Joel)
 
+Overview and status: https://huboard.com/sbsdev/pipeline-mod-sbs
+
 Meaning of labels:
 - **XS** = 1h .. 2h
 - **S** = 2h .. 1d
