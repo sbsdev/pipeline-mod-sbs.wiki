@@ -10,11 +10,14 @@ See list of issues:
 Overview and status: https://huboard.com/sbsdev/pipeline-mod-sbs
 
 Meaning of labels:
-- **XS** = 1h .. 2h
-- **S** = 2h .. 1d
-- **M** = 1d .. 2d
-- **L** = 2d .. 1w
-- **XL** = 1w .. 2w
+
+Label  | Effort
+-------|------
+**XS** | 1h .. 2h
+**S**  | 2h .. 1d
+**M**  | 1d .. 2d
+**L**  | 2d .. 1w
+**XL** | 1w .. 2w
 
 If you sum everything we end up with something between 200 and 440 hours (between 2 and 4.5 month if I work 3/5 and would work alone). It's a very rough estimate but at least it gives an idea.
 
